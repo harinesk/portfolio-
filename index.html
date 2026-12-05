@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harine Sadish Kumar | Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <h1 style="color: #fff; font-size: 28px;">Harine<span style="color: #ff004f;">.</span></h1>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>B.E. Computer Science Student</p>
+            <h1>Hi, I'm <span>Harine Sadish Kumar</span><br>from Chennai</h1>
+        </div>
+    </div>
+</div>
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.jpeg" alt="Harine Sadish Kumar">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I'm a second-year B.E. Computer Science and Engineering student at Rajalakshmi Engineering College, Chennai. I enjoy problem-solving and building things people can actually use, and I'm learning full-stack development and applied AI by building real projects. I'm the Event Head of the IEEE Computer Society at my college, where I help plan and coordinate events for other students.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Python</span><br>Programming, problem-solving and DBMS</li>
+                        <li><span>Java</span><br>Object-oriented programming and core Java</li>
+                        <li><span>SQL / DBMS</span><br>Databases and data structures</li>
+                        <li><span>Web Development</span><br>HTML, CSS and JavaScript — currently learning</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2026 — Present</span><br>Event Head, IEEE Computer Society, Rajalakshmi Engineering College</li>
+                        <li><span>Core Java Training</span><br>One-month Core Java training, FITA Academy</li>
+                        <li><span>AWS Workshop</span><br>Cloud workshop at Rajalakshmi Engineering College</li>
+                        <li><span>Volunteering</span><br>ICCDS volunteering at Rajalakshmi Engineering College</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2025 — Present</span><br>B.E. Computer Science and Engineering, Rajalakshmi Engineering College, Chennai</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fas fa-code"></i>
+                <h2>Web Development</h2>
+                <p>Building responsive websites with HTML, CSS and JavaScript. I'm currently learning front-end development by building real projects.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+            <div>
+                <i class="fas fa-database"></i>
+                <h2>Python &amp; Databases</h2>
+                <p>Writing Python programs and working with SQL and DBMS — from logic and data structures to storing and retrieving real data.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+            <div>
+                <i class="fas fa-robot"></i>
+                <h2>Applied AI</h2>
+                <p>Learning applied AI and machine learning, and exploring how AI can be used in useful, real applications.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png" alt="ClubConnect">
+                <div class="layer">
+                    <h3>ClubConnect</h3>
+                    <p>A centralised platform to discover, explore and connect with college clubs and societies — club directory, recruitment hub, event discovery and join requests.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-2.png" alt="ReTrace">
+                <div class="layer">
+                    <h3>ReTrace</h3>
+                    <p>A searchable knowledge base of programming errors, debugging attempts and solutions from lab sessions, categorised by language and subject.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-3.png" alt="CampusConnect">
+                <div class="layer">
+                    <h3>CampusConnect</h3>
+                    <p>A student-focused full-stack application for campus life. In progress — not yet deployed. Next step: testing it with real students.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</div>
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i> harinesk08@gmail.com</p>
+                <p><i class="fas fa-phone-square-alt"></i> +91 8807117611</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/harine-sadish-kumar-b7a68241b/"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <a href="images/mycv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Harine Sadish Kumar. Made with <i class="fas fa-heart"></i> by Harine Sadish Kumar</p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
